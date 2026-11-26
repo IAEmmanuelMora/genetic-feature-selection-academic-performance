@@ -1,0 +1,79 @@
+{
+  "tipo": "DATOS ORIGINALES UCI",
+  "fuente": "datos\\student-por.csv",
+  "sha256": "a7594a11d7771c0efe1a740824e0e833da9c4cad07c39a9766a874575563fb3f",
+  "filas": 649,
+  "columnas_totales": 33,
+  "n_desarrollo": 519,
+  "n_prueba": 130,
+  "distribucion_total": {
+    "0": 100,
+    "1": 549
+  },
+  "distribucion_desarrollo": {
+    "0": 80,
+    "1": 439
+  },
+  "distribucion_prueba": {
+    "0": 20,
+    "1": 110
+  },
+  "caracteristicas_candidatas": [
+    "school",
+    "sex",
+    "age",
+    "address",
+    "famsize",
+    "Pstatus",
+    "Medu",
+    "Fedu",
+    "Mjob",
+    "Fjob",
+    "reason",
+    "guardian",
+    "traveltime",
+    "studytime",
+    "failures",
+    "schoolsup",
+    "famsup",
+    "paid",
+    "activities",
+    "nursery",
+    "higher",
+    "internet",
+    "romantic",
+    "famrel",
+    "freetime",
+    "goout",
+    "Dalc",
+    "Walc",
+    "health",
+    "absences"
+  ],
+  "semilla_division": 2026,
+  "semillas": [
+    2026,
+    2027,
+    2028,
+    2029,
+    2030,
+    2031,
+    2032,
+    2033
+  ],
+  "validacion_interna": "StratifiedKFold(3, shuffle=True, random_state=2026)",
+  "poblacion": 12,
+  "generaciones": 10,
+  "lambda": [
+    0.0,
+    0.05
+  ],
+  "algoritmo": "AG binario / torneo 3 / cruce uniforme p=0.8 / mutacion p=1/n / 2 elite",
+  "arboles_rf": 50,
+  "max_leaf": "min_samples_leaf=2",
+  "clase_0": "reprobacion (G3<10)",
+  "clase_1": "aprobacion (G3>=10)",
+  "version_python": "3.11.15",
+  "version_sklearn": "1.8.0",
+  "nota": "Presupuesto ejecutado reducido (8 semillas x 12 individuos x 10 generaciones x 50 arboles) con respecto al plan original (20 x 30 x 40 x 100). Las semillas NO son muestras independientes. La prueba final es fija; no ajustar después de verla."
+}

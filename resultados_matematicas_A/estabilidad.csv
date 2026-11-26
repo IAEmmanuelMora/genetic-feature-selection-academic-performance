@@ -1,0 +1,8 @@
+metodo,jaccard_medio,pares
+AG_lambda_0,0.3720830932053842,28
+AG_lambda_0.05,0.32753039812416196,28
+Aleatoria_lambda_0,0.4264636342820775,28
+Aleatoria_lambda_0.05,0.3135203091445159,28
+RFE,,0
+SelectKBest,,0
+Todas,,0

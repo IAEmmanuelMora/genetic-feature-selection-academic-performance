@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "Si utilizas este repositorio, cita el software y el dataset original de UCI."
+type: software
+title: "Selección genética de características para predecir el rendimiento académico: estudio de caso"
+authors:
+  - family-names: "Morales Hernández"
+    given-names: "E."
+  - family-names: "Flores García"
+    given-names: "K. I."
+  - family-names: "Islas Avila"
+    given-names: "G."
+version: "1.0.0"
+date-released: "2026-11-25"
+license: MIT
+keywords:
+  - "algoritmos genéticos"
+  - "selección de características"
+  - "rendimiento académico"
+  - "random forest"

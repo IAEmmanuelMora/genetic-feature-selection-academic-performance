@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+.venv/
+venv/
+.env
+.env.*
+
+# IDE, sistema y temporales
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+~$*
+
+# Salidas locales nuevas (sin excluir los resultados originales publicados)
+prueba_local_*/
+reproduccion_*/
+PRUEBA_SINTETICA*/
+
+# Evitar documentos privados o borradores en la raíz
+*.docx
+*.pdf

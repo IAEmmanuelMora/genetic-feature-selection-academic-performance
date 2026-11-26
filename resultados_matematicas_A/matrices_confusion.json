@@ -1,0 +1,527 @@
+[
+  {
+    "metodo": "Todas",
+    "semilla": 2026,
+    "lambda": null,
+    "matriz_confusion_0_1": [
+      [
+        6,
+        20
+      ],
+      [
+        7,
+        46
+      ]
+    ]
+  },
+  {
+    "metodo": "SelectKBest",
+    "semilla": 2026,
+    "lambda": null,
+    "matriz_confusion_0_1": [
+      [
+        6,
+        20
+      ],
+      [
+        7,
+        46
+      ]
+    ]
+  },
+  {
+    "metodo": "RFE",
+    "semilla": 2026,
+    "lambda": null,
+    "matriz_confusion_0_1": [
+      [
+        8,
+        18
+      ],
+      [
+        6,
+        47
+      ]
+    ]
+  },
+  {
+    "metodo": "AG_lambda_0",
+    "semilla": 2026,
+    "lambda": 0.0,
+    "matriz_confusion_0_1": [
+      [
+        11,
+        15
+      ],
+      [
+        13,
+        40
+      ]
+    ]
+  },
+  {
+    "metodo": "Aleatoria_lambda_0",
+    "semilla": 2026,
+    "lambda": 0.0,
+    "matriz_confusion_0_1": [
+      [
+        9,
+        17
+      ],
+      [
+        12,
+        41
+      ]
+    ]
+  },
+  {
+    "metodo": "AG_lambda_0",
+    "semilla": 2027,
+    "lambda": 0.0,
+    "matriz_confusion_0_1": [
+      [
+        10,
+        16
+      ],
+      [
+        7,
+        46
+      ]
+    ]
+  },
+  {
+    "metodo": "Aleatoria_lambda_0",
+    "semilla": 2027,
+    "lambda": 0.0,
+    "matriz_confusion_0_1": [
+      [
+        6,
+        20
+      ],
+      [
+        7,
+        46
+      ]
+    ]
+  },
+  {
+    "metodo": "AG_lambda_0",
+    "semilla": 2028,
+    "lambda": 0.0,
+    "matriz_confusion_0_1": [
+      [
+        12,
+        14
+      ],
+      [
+        5,
+        48
+      ]
+    ]
+  },
+  {
+    "metodo": "Aleatoria_lambda_0",
+    "semilla": 2028,
+    "lambda": 0.0,
+    "matriz_confusion_0_1": [
+      [
+        7,
+        19
+      ],
+      [
+        9,
+        44
+      ]
+    ]
+  },
+  {
+    "metodo": "AG_lambda_0",
+    "semilla": 2029,
+    "lambda": 0.0,
+    "matriz_confusion_0_1": [
+      [
+        10,
+        16
+      ],
+      [
+        12,
+        41
+      ]
+    ]
+  },
+  {
+    "metodo": "Aleatoria_lambda_0",
+    "semilla": 2029,
+    "lambda": 0.0,
+    "matriz_confusion_0_1": [
+      [
+        8,
+        18
+      ],
+      [
+        9,
+        44
+      ]
+    ]
+  },
+  {
+    "metodo": "AG_lambda_0",
+    "semilla": 2030,
+    "lambda": 0.0,
+    "matriz_confusion_0_1": [
+      [
+        7,
+        19
+      ],
+      [
+        7,
+        46
+      ]
+    ]
+  },
+  {
+    "metodo": "Aleatoria_lambda_0",
+    "semilla": 2030,
+    "lambda": 0.0,
+    "matriz_confusion_0_1": [
+      [
+        11,
+        15
+      ],
+      [
+        15,
+        38
+      ]
+    ]
+  },
+  {
+    "metodo": "AG_lambda_0",
+    "semilla": 2031,
+    "lambda": 0.0,
+    "matriz_confusion_0_1": [
+      [
+        12,
+        14
+      ],
+      [
+        12,
+        41
+      ]
+    ]
+  },
+  {
+    "metodo": "Aleatoria_lambda_0",
+    "semilla": 2031,
+    "lambda": 0.0,
+    "matriz_confusion_0_1": [
+      [
+        9,
+        17
+      ],
+      [
+        11,
+        42
+      ]
+    ]
+  },
+  {
+    "metodo": "AG_lambda_0",
+    "semilla": 2032,
+    "lambda": 0.0,
+    "matriz_confusion_0_1": [
+      [
+        11,
+        15
+      ],
+      [
+        13,
+        40
+      ]
+    ]
+  },
+  {
+    "metodo": "Aleatoria_lambda_0",
+    "semilla": 2032,
+    "lambda": 0.0,
+    "matriz_confusion_0_1": [
+      [
+        11,
+        15
+      ],
+      [
+        16,
+        37
+      ]
+    ]
+  },
+  {
+    "metodo": "AG_lambda_0",
+    "semilla": 2033,
+    "lambda": 0.0,
+    "matriz_confusion_0_1": [
+      [
+        13,
+        13
+      ],
+      [
+        6,
+        47
+      ]
+    ]
+  },
+  {
+    "metodo": "Aleatoria_lambda_0",
+    "semilla": 2033,
+    "lambda": 0.0,
+    "matriz_confusion_0_1": [
+      [
+        7,
+        19
+      ],
+      [
+        7,
+        46
+      ]
+    ]
+  },
+  {
+    "metodo": "AG_lambda_0.05",
+    "semilla": 2026,
+    "lambda": 0.05,
+    "matriz_confusion_0_1": [
+      [
+        11,
+        15
+      ],
+      [
+        13,
+        40
+      ]
+    ]
+  },
+  {
+    "metodo": "Aleatoria_lambda_0.05",
+    "semilla": 2026,
+    "lambda": 0.05,
+    "matriz_confusion_0_1": [
+      [
+        12,
+        14
+      ],
+      [
+        11,
+        42
+      ]
+    ]
+  },
+  {
+    "metodo": "AG_lambda_0.05",
+    "semilla": 2027,
+    "lambda": 0.05,
+    "matriz_confusion_0_1": [
+      [
+        10,
+        16
+      ],
+      [
+        7,
+        46
+      ]
+    ]
+  },
+  {
+    "metodo": "Aleatoria_lambda_0.05",
+    "semilla": 2027,
+    "lambda": 0.05,
+    "matriz_confusion_0_1": [
+      [
+        6,
+        20
+      ],
+      [
+        7,
+        46
+      ]
+    ]
+  },
+  {
+    "metodo": "AG_lambda_0.05",
+    "semilla": 2028,
+    "lambda": 0.05,
+    "matriz_confusion_0_1": [
+      [
+        11,
+        15
+      ],
+      [
+        7,
+        46
+      ]
+    ]
+  },
+  {
+    "metodo": "Aleatoria_lambda_0.05",
+    "semilla": 2028,
+    "lambda": 0.05,
+    "matriz_confusion_0_1": [
+      [
+        10,
+        16
+      ],
+      [
+        13,
+        40
+      ]
+    ]
+  },
+  {
+    "metodo": "AG_lambda_0.05",
+    "semilla": 2029,
+    "lambda": 0.05,
+    "matriz_confusion_0_1": [
+      [
+        8,
+        18
+      ],
+      [
+        10,
+        43
+      ]
+    ]
+  },
+  {
+    "metodo": "Aleatoria_lambda_0.05",
+    "semilla": 2029,
+    "lambda": 0.05,
+    "matriz_confusion_0_1": [
+      [
+        11,
+        15
+      ],
+      [
+        13,
+        40
+      ]
+    ]
+  },
+  {
+    "metodo": "AG_lambda_0.05",
+    "semilla": 2030,
+    "lambda": 0.05,
+    "matriz_confusion_0_1": [
+      [
+        8,
+        18
+      ],
+      [
+        12,
+        41
+      ]
+    ]
+  },
+  {
+    "metodo": "Aleatoria_lambda_0.05",
+    "semilla": 2030,
+    "lambda": 0.05,
+    "matriz_confusion_0_1": [
+      [
+        11,
+        15
+      ],
+      [
+        15,
+        38
+      ]
+    ]
+  },
+  {
+    "metodo": "AG_lambda_0.05",
+    "semilla": 2031,
+    "lambda": 0.05,
+    "matriz_confusion_0_1": [
+      [
+        12,
+        14
+      ],
+      [
+        12,
+        41
+      ]
+    ]
+  },
+  {
+    "metodo": "Aleatoria_lambda_0.05",
+    "semilla": 2031,
+    "lambda": 0.05,
+    "matriz_confusion_0_1": [
+      [
+        9,
+        17
+      ],
+      [
+        7,
+        46
+      ]
+    ]
+  },
+  {
+    "metodo": "AG_lambda_0.05",
+    "semilla": 2032,
+    "lambda": 0.05,
+    "matriz_confusion_0_1": [
+      [
+        13,
+        13
+      ],
+      [
+        11,
+        42
+      ]
+    ]
+  },
+  {
+    "metodo": "Aleatoria_lambda_0.05",
+    "semilla": 2032,
+    "lambda": 0.05,
+    "matriz_confusion_0_1": [
+      [
+        11,
+        15
+      ],
+      [
+        16,
+        37
+      ]
+    ]
+  },
+  {
+    "metodo": "AG_lambda_0.05",
+    "semilla": 2033,
+    "lambda": 0.05,
+    "matriz_confusion_0_1": [
+      [
+        13,
+        13
+      ],
+      [
+        6,
+        47
+      ]
+    ]
+  },
+  {
+    "metodo": "Aleatoria_lambda_0.05",
+    "semilla": 2033,
+    "lambda": 0.05,
+    "matriz_confusion_0_1": [
+      [
+        7,
+        19
+      ],
+      [
+        7,
+        46
+      ]
+    ]
+  }
+]

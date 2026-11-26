@@ -1,0 +1,79 @@
+{
+  "tipo": "DATOS ORIGINALES UCI",
+  "fuente": "datos\\student-mat.csv",
+  "sha256": "e47f9ee225e1ee6e69b7564e6dac7123e80b8486677fe111f351964cef5dec80",
+  "filas": 395,
+  "columnas_totales": 33,
+  "n_desarrollo": 316,
+  "n_prueba": 79,
+  "distribucion_total": {
+    "0": 130,
+    "1": 265
+  },
+  "distribucion_desarrollo": {
+    "0": 104,
+    "1": 212
+  },
+  "distribucion_prueba": {
+    "0": 26,
+    "1": 53
+  },
+  "caracteristicas_candidatas": [
+    "school",
+    "sex",
+    "age",
+    "address",
+    "famsize",
+    "Pstatus",
+    "Medu",
+    "Fedu",
+    "Mjob",
+    "Fjob",
+    "reason",
+    "guardian",
+    "traveltime",
+    "studytime",
+    "failures",
+    "schoolsup",
+    "famsup",
+    "paid",
+    "activities",
+    "nursery",
+    "higher",
+    "internet",
+    "romantic",
+    "famrel",
+    "freetime",
+    "goout",
+    "Dalc",
+    "Walc",
+    "health",
+    "absences"
+  ],
+  "semilla_division": 2026,
+  "semillas": [
+    2026,
+    2027,
+    2028,
+    2029,
+    2030,
+    2031,
+    2032,
+    2033
+  ],
+  "validacion_interna": "StratifiedKFold(3, shuffle=True, random_state=2026)",
+  "poblacion": 12,
+  "generaciones": 10,
+  "lambda": [
+    0.0,
+    0.05
+  ],
+  "algoritmo": "AG binario / torneo 3 / cruce uniforme p=0.8 / mutacion p=1/n / 2 elite",
+  "arboles_rf": 50,
+  "max_leaf": "min_samples_leaf=2",
+  "clase_0": "reprobacion (G3<10)",
+  "clase_1": "aprobacion (G3>=10)",
+  "version_python": "3.11.15",
+  "version_sklearn": "1.8.0",
+  "nota": "Presupuesto ejecutado reducido (8 semillas x 12 individuos x 10 generaciones x 50 arboles) con respecto al plan original (20 x 30 x 40 x 100). Las semillas NO son muestras independientes. La prueba final es fija; no ajustar después de verla."
+}
